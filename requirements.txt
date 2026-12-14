@@ -1,0 +1,4 @@
+# Linux Firewall Manager needs NO external Python packages.
+# Everything it uses (subprocess, ipaddress, argparse, unittest, ...) is
+# already included with Python 3. This file exists so that
+# "pip install -r requirements.txt" works and so you can add packages later.

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+logs/*.log
+data/demo_state.json
+data/*.tmp
+.vscode/
